@@ -1,0 +1,21 @@
+{
+  "id": "aisgo-image-engine",
+  "name": "AISGO",
+  "fullName": "Sistema de IA Generativa Offline",
+  "version": "1.3.0",
+  "targetHost": "OffAI",
+  "targetAi": "Luminous",
+  "aliasAi": "Lumen",
+  "entry": "aisgo-plugin.js",
+  "examplesFile": "aisgo-examples.json",
+  "autoAttachTo": "Luminous",
+  "outputFormat": "image/png",
+  "supportedKinds": [
+    "diagram",
+    "card",
+    "badge",
+    "icon_grid",
+    "scene_abstract"
+  ],
+  "maxCanvasSize": 768
+}

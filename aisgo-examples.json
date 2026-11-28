@@ -1,0 +1,196 @@
+[
+  {
+    "id": "aisgo-ex-diagram-01",
+    "kind": "diagram",
+    "tags": [
+      "fluxo",
+      "diagrama",
+      "etapas",
+      "rede",
+      "processo",
+      "flow",
+      "diagram"
+    ],
+    "palette": [
+      "#090d16",
+      "#38bdf8",
+      "#34d399",
+      "#f8fafc"
+    ],
+    "layers": [
+      {
+        "type": "bar",
+        "x": 0.1,
+        "y": 0.24,
+        "w": 0.18,
+        "h": 0.12
+      },
+      {
+        "type": "bar",
+        "x": 0.31,
+        "y": 0.39,
+        "w": 0.18,
+        "h": 0.12
+      },
+      {
+        "type": "bar",
+        "x": 0.52,
+        "y": 0.54,
+        "w": 0.18,
+        "h": 0.12
+      },
+      {
+        "type": "bar",
+        "x": 0.73,
+        "y": 0.24,
+        "w": 0.18,
+        "h": 0.12
+      }
+    ]
+  },
+  {
+    "id": "aisgo-ex-card-01",
+    "kind": "card",
+    "tags": [
+      "card",
+      "cartão",
+      "cartao",
+      "painel",
+      "resumo",
+      "ficha"
+    ],
+    "palette": [
+      "#0f172a",
+      "#818cf8",
+      "#38bdf8",
+      "#f8fafc"
+    ],
+    "layers": [
+      {
+        "type": "bar",
+        "x": 0.1,
+        "y": 0.16,
+        "w": 0.8,
+        "h": 0.62
+      },
+      {
+        "type": "bar",
+        "x": 0.16,
+        "y": 0.24,
+        "w": 0.44,
+        "h": 0.06
+      },
+      {
+        "type": "orb",
+        "x": 0.74,
+        "y": 0.58,
+        "r": 0.11
+      }
+    ]
+  },
+  {
+    "id": "aisgo-ex-badge-01",
+    "kind": "badge",
+    "tags": [
+      "badge",
+      "selo",
+      "emblema",
+      "destaque",
+      "lumen"
+    ],
+    "palette": [
+      "#090d16",
+      "#34d399",
+      "#38bdf8",
+      "#f8fafc"
+    ],
+    "layers": [
+      {
+        "type": "orb",
+        "x": 0.5,
+        "y": 0.46,
+        "r": 0.25
+      },
+      {
+        "type": "bar",
+        "x": 0.24,
+        "y": 0.42,
+        "w": 0.52,
+        "h": 0.08
+      }
+    ]
+  },
+  {
+    "id": "aisgo-ex-icons-01",
+    "kind": "icon_grid",
+    "tags": [
+      "ícone",
+      "icone",
+      "icon",
+      "grade",
+      "grid",
+      "módulos",
+      "modulos"
+    ],
+    "palette": [
+      "#090d16",
+      "#a78bfa",
+      "#38bdf8",
+      "#f8fafc"
+    ],
+    "layers": [
+      {
+        "type": "orb",
+        "x": 0.18,
+        "y": 0.28,
+        "r": 0.08
+      },
+      {
+        "type": "bar",
+        "x": 0.45,
+        "y": 0.22,
+        "w": 0.14,
+        "h": 0.14
+      },
+      {
+        "type": "orb",
+        "x": 0.72,
+        "y": 0.28,
+        "r": 0.08
+      }
+    ]
+  },
+  {
+    "id": "aisgo-ex-scene-01",
+    "kind": "scene_abstract",
+    "tags": [
+      "lumen",
+      "luminous",
+      "luz",
+      "abstrato",
+      "energia",
+      "offline",
+      "offai"
+    ],
+    "palette": [
+      "#090d16",
+      "#38bdf8",
+      "#818cf8",
+      "#f8fafc"
+    ],
+    "layers": [
+      {
+        "type": "orb",
+        "x": 0.36,
+        "y": 0.42,
+        "r": 0.19
+      },
+      {
+        "type": "orb",
+        "x": 0.64,
+        "y": 0.52,
+        "r": 0.14
+      }
+    ]
+  }
+]
